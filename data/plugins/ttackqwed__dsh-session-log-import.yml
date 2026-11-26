@@ -5,4 +5,4 @@ description:
   en: Restore a DSH session-log export ZIP as a stored session, so an exported conversation returns to the sidebar with its title, turns, tool calls, and usage and can be continued.
   zh: 把 DSH 会话日志导出包还原成存储会话，让导出的对话带着标题、轮次、工具调用与用量回到侧栏并能继续。
 icon: https://raw.githubusercontent.com/ttackqwed/dsh-session-log-import/main/icon.png
-tarball: https://github.com/ttackqwed/dsh-session-log-import/releases/download/v1.0.0/dsh-session-log-import-1.0.0.tgz
+tarball: https://github.com/ttackqwed/dsh-session-log-import/releases/download/v1.0.1/dsh-session-log-import-1.0.1.tgz
